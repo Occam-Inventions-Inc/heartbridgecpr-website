@@ -2,17 +2,36 @@
 
 Source for the HeartBridge website, published with GitHub Pages.
 
-## Editing a page
-Page text lives in the `.md` files at the top level (`index.md` is the home page).
+## Where things live
+
+| What | File |
+|---|---|
+| Home page | `index.md` |
+| About page | `about.md` |
+| News items | `_data/news.yml` |
+| Email, LinkedIn, newsletter, disclaimer | `_config.yml` |
+| Photos | `assets/images/` |
+| Demo video | `assets/video/` |
+| Styling | `assets/css/site.css` |
+| Shared header and footer | `_layouts/default.html` |
+
+## Editing text
 
 1. Open the file on github.com and click the pencil icon.
-2. Edit the text below the `---` block. Leave the `---` block itself alone.
+2. Change the words between the tags. Leave the tags themselves (`<p>`, `<h2>` and so on) and the `---` block at the top alone.
 3. Click **Commit changes**, choose **Create a new branch**, then **Propose changes**.
-4. Fill in the checklist, then merge the pull request. The live site updates a minute or two later.
+4. Fill in the regulatory checklist, then merge the pull request. The live site updates a minute or two later.
 
-Markdown basics: `## Heading`, `**bold**`, `[link text](https://example.com)`, and a blank line between paragraphs.
+## Adding a news item
 
-## Files you'll rarely touch
-- `_layouts/default.html`: the shared page frame (header, menu, footer)
-- `assets/css/site.css`: styling
-- `_config.yml`: site settings and the menu
+Open `_data/news.yml`, copy one block (from `- date:` down to its last link), paste it at the top and edit it. The page sorts items by `date` automatically.
+
+## Adding photos
+
+Upload with **Add file → Upload files** into `assets/images/`, using the exact file name the page expects. Until a photo is uploaded, the page shows a dashed placeholder telling you the file name.
+
+- `assets/images/team.jpg`: About page team photo
+
+## Demo video
+
+The home page plays `assets/video/heartbridge-demo.mp4` with `assets/video/demo-poster.jpg` as its still image. Keep the video under about 25 MB so it loads quickly.
