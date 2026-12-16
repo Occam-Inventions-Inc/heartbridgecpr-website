@@ -2,8 +2,31 @@
 layout: default
 title: News
 permalink: /news
+description: News, articles and events from the HeartBridge team.
 ---
 
-# News
+<section class="page-intro">
+  <div class="wrap">
+    <p class="eyebrow">News</p>
+    <h1>News and updates.</h1>
+    <p class="lead">Articles, events and progress from the HeartBridge team.</p>
+  </div>
+</section>
 
-Placeholder. Content for this page will be added once the design and approved wording are in place.
+<section class="section">
+  <div class="wrap">
+    <ul class="news-list">
+      {% assign items = site.data.news | sort: "date" | reverse %}
+      {% for item in items %}
+      <li class="news-item">
+        <p class="news-meta"><span class="tag">{{ item.type }}</span> {{ item.display_date }} &middot; {{ item.source }}</p>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.summary }}</p>
+        <p class="news-links">
+          {% for link in item.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+        </p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

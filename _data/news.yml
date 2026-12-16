@@ -1,0 +1,76 @@
+# News items, newest first. To add one, copy a block and edit it.
+# date: used for sorting (YYYY-MM-DD). display_date: what visitors see.
+# type: Article, Op-ed or Event. links: as many as you like.
+
+- date: 2026-10-19
+  display_date: October 2026
+  type: Op-ed
+  title: "Bystander CPR: Rethinking Lifesaving Action"
+  source: Red Social Innovation
+  summary: >-
+    An op-ed by Edna Daudi for Red Social Innovation, a network supported by the
+    French and Spanish Red Cross, looks at how to make CPR easier for bystanders
+    to deliver and features HeartBridge as one approach.
+  links:
+    - label: Read the op-ed
+      url: https://red-social-innovation.com/en/bystander-cpr-heartbridge/
+
+- date: 2026-09-02
+  display_date: September 2, 2026
+  type: Article
+  title: Engineering the Next Step in Bystander CPR
+  source: Test Labs
+  summary: >-
+    Written by team member Kayla Robertson. The piece looks at why AEDs made it
+    into public spaces while mechanical CPR has stayed with professionals, and
+    what it would take to change that.
+  links:
+    - label: Read the article
+      url: https://testlabsuk.com/blog/engineering-the-next-step-in-bystander-cpr/
+    - label: LinkedIn post
+      url: https://www.linkedin.com/feed/update/urn:li:activity:7500928956036964353
+
+- date: 2026-08-26
+  display_date: August 26–27, 2026
+  type: Event
+  title: MEDevice Boston 2026
+  source: Boston, MA
+  summary: >-
+    Trent and Jack attended MEDevice Boston, which brings together device
+    manufacturers, engineers and startups. We came away with new insights and
+    connections, and look forward to returning next year.
+  links:
+    - label: About the event
+      url: https://www.medeviceboston.com/
+    - label: LinkedIn post
+      url: https://www.linkedin.com/feed/update/urn:li:activity:7500210501864308738
+
+- date: 2026-05-27
+  display_date: May 27–28, 2026
+  type: Event
+  title: DeviceTalks Boston 2026
+  source: Boston, MA
+  summary: >-
+    We attended DeviceTalks Boston, one of the leading events for medical
+    technology innovators, to build relationships and gather feedback on
+    HeartBridge.
+  links:
+    - label: About the event
+      url: https://boston.devicetalks.com/
+    - label: LinkedIn post
+      url: https://www.linkedin.com/posts/automatic-cpr-heartbridge-share-7467576108767576064-bA3a/
+
+- date: 2026-03-14
+  display_date: March 14, 2026
+  type: Event
+  title: REVIVE 2026
+  source: Penn Medicine, Philadelphia
+  summary: >-
+    We showed HeartBridge at REVIVE, the resuscitation conference hosted by Penn
+    Medicine's Center for Resuscitation Science, and gathered valuable feedback
+    from clinicians. MIT MechE also featured our visit on social media.
+  links:
+    - label: Instagram post
+      url: https://www.instagram.com/p/DWHcvMaFkSl/
+    - label: LinkedIn post
+      url: https://www.linkedin.com/posts/heartbridgecpr_students-kalin-le-trent-lee-and-jonathan-activity-7441073761052733440-JKGn/
