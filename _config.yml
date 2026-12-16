@@ -1,0 +1,23 @@
+title: HeartBridge
+description: Bystander CPR device
+# While the site lives at trentoi.github.io/heartbridgecpr-website, baseurl must match the repo name.
+# When heartbridgecpr.com is connected, change baseurl to "" and url to "https://heartbridgecpr.com".
+url: "https://trentoi.github.io"
+baseurl: "/heartbridgecpr-website"
+# true = search engines are told not to index this copy. Set to false at launch.
+staging: true
+
+nav:
+  - title: Home
+    url: /
+  - title: About
+    url: /about-heartbridge-mit
+  - title: Locations
+    url: /locations
+  - title: News
+    url: /news
+  - title: Contact
+    url: /contact
+
+exclude:
+  - README.md
