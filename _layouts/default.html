@@ -41,6 +41,7 @@
         {% for item in site.nav %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}
       </nav>
       <div class="footer-contact">
+        <span>{{ site.location }}</span>
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         <a href="{{ site.linkedin }}">LinkedIn</a>
       </div>

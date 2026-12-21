@@ -12,7 +12,7 @@ redirect_from:
     <div class="hero-text">
       <p class="eyebrow">Automated CPR for bystanders</p>
       <h1>Every second counts.</h1>
-      <p class="lead">HeartBridge is developing an automated CPR device for public places. It is designed so that someone with no medical training can start chest compressions while help is on the way.</p>
+      <p class="lead">HeartBridge is developing an automated CPR device for public places. It is designed so that rescuers with no medical training can start chest compressions on a patient while help is on the way.</p>
       <div class="actions">
         <a class="button" href="#contact">Contact us</a>
         <a class="text-link" href="#advantage">How it's different</a>
@@ -46,11 +46,11 @@ redirect_from:
       </div>
       <div class="stat">
         <p class="stat-figure">2&ndash;3&times;</p>
-        <p>CPR started right away can double or triple the chance of survival.<sup><a href="#sources">1</a></sup></p>
+        <p>CPR started immediately can double or triple the chance of survival.<sup><a href="#sources">1</a></sup></p>
       </div>
       <div class="stat">
         <p class="stat-figure">1&ndash;2 min</p>
-        <p>Compression quality can start to drop within the first minute or two as the rescuer tires.<sup><a href="#sources">2</a></sup></p>
+        <p>Compression quality can drop within the first minute or two as rescuers tire.<sup><a href="#sources">2</a></sup></p>
       </div>
     </div>
   </div>
@@ -60,36 +60,39 @@ redirect_from:
   <div class="wrap"><div class="mission-inner">
     <p class="eyebrow">Our mission</p>
     <p class="mission-statement">Help bystanders give high-quality CPR, without professional training or physical strength.</p>
-    <p>AEDs moved out of ambulances and into airports, gyms and schools. Mechanical CPR hasn't made that move yet. Our goal is to build a device simple enough to sit in the same public places.</p>
+    <p>Decades ago, AEDs moved out of ambulances and into airports, gyms and schools. Mechanical CPR hasn't made that move yet. Our goal is to build a device simple enough to sit in the same public places.</p>
   </div></div>
 </section>
 
 <section class="section" id="advantage">
   <div class="wrap">
     <p class="eyebrow">The HeartBridge advantage</p>
-    <h2>Built for the first few minutes.</h2>
+    <h2>Simplicity, built for the first few minutes.</h2>
+    <div class="advantage-grid">
     <div class="features">
       <div class="feature">
         <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27h28M6 27V11h20v16M16 11v8M12 19h8"/></svg>
         <div>
           <h3>Over-the-top design</h3>
-          <p>HeartBridge stands over the person's chest. There's no backboard to slide underneath them first.</p>
+          <p>HeartBridge deploys over the top of the patient's chest, removing the need to slide a backboard underneath them first.</p>
         </div>
       </div>
       <div class="feature">
         <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12h5l7-6v20l-7-6H4zM21 11a6 6 0 0 1 0 10M24 7a11 11 0 0 1 0 18"/></svg>
         <div>
           <h3>Guided setup</h3>
-          <p>Audio, visual and written prompts walk the user through each step, from unfolding the device to positioning it.</p>
+          <p>Audio, visual and written prompts walk the rescuers through each step, from deploying the device to positioning it.</p>
         </div>
       </div>
       <div class="feature">
         <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10l11-5 11 5v12l-11 5-11-5zM5 10l11 5 11-5M16 15v12"/></svg>
         <div>
           <h3>Compact storage</h3>
-          <p>The frame folds down for storage, so it can be kept ready in a public space and unfolded when it's needed.</p>
+          <p>The frame is folded in for storage, but is deployed quickly with the press of a button.</p>
         </div>
       </div>
+    </div>
+    {% include photo.html src="/assets/images/device-closeup.jpg" alt="Close-up of the HeartBridge prototype, showing its display and handles" label="Device close-up" class="photo-tall" %}
     </div>
   </div>
 </section>
@@ -103,7 +106,7 @@ redirect_from:
     </div>
     <div class="newsletter">
       <h3>Get updates</h3>
-      <p>Occasional news on HeartBridge's progress. No spam.</p>
+      <p>Occasional news on HeartBridge's progress. Not spam (we promise).</p>
       {% if site.newsletter_action != "" %}
       <form action="{{ site.newsletter_action }}" method="post">
       {% else %}

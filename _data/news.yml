@@ -1,6 +1,7 @@
 # News items, newest first. To add one, copy a block and edit it.
 # date: used for sorting (YYYY-MM-DD). display_date: what visitors see.
 # type: Article, Op-ed or Event. links: as many as you like.
+# image (optional): a preview photo, e.g. /assets/images/news/revive-2026.jpg
 
 - date: 2026-10-19
   display_date: October 2026

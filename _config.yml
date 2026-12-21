@@ -8,6 +8,7 @@ baseurl: "/heartbridgecpr-website"
 staging: true
 
 # Contact details used across the site
+location: Somerville, MA
 email: support@hbcpr.com
 linkedin: https://www.linkedin.com/company/heartbridgecpr/
 

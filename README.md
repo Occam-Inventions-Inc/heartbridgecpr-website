@@ -30,7 +30,11 @@ Open `_data/news.yml`, copy one block (from `- date:` down to its last link), pa
 
 Upload with **Add file → Upload files** into `assets/images/`, using the exact file name the page expects. Until a photo is uploaded, the page shows a dashed placeholder telling you the file name.
 
-- `assets/images/team.jpg`: About page team photo
+- `assets/images/team.jpg`: About page, next to "Our journey"
+- `assets/images/device-closeup.jpg`: Home page, next to "The HeartBridge advantage"
+- `assets/images/library/`: photos kept for later, not shown on any page yet
+
+To give a news item a preview photo, upload it to `assets/images/news/` and add a line like `image: /assets/images/news/revive-2026.jpg` to that item in `_data/news.yml`.
 
 ## Demo video
 
