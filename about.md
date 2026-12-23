@@ -20,19 +20,19 @@ description: HeartBridge began as an MIT mechanical engineering team project and
     <div class="carousel media-carousel" aria-label="HeartBridge video and photos" tabindex="0">
       <div class="carousel-track">
         <figure class="slide">
-          <video controls preload="metadata" playsinline poster="{{ '/assets/video/demo-poster.jpg' | relative_url }}">
-            <source src="{{ '/assets/video/heartbridge-demo.mp4' | relative_url }}" type="video/mp4">
-            Your browser can't play this video.
-          </video>
-          <figcaption>A HeartBridge prototype being set up on a training manikin.</figcaption>
-        </figure>
-        <figure class="slide">
           <img src="{{ '/assets/images/team.jpg' | relative_url }}" alt="The HeartBridge team waving on stage at MIT, with the prototype in front of them" loading="lazy">
           <figcaption>2.009 final presentations, MIT, December 2025.</figcaption>
         </figure>
         <figure class="slide">
           <img src="{{ '/assets/images/team-lab.jpg' | relative_url }}" alt="The full 2.009 team gathered around the HeartBridge prototype in the lab" loading="lazy">
           <figcaption>The 2.009 team in the lab.</figcaption>
+        </figure>
+        <figure class="slide">
+          <video controls preload="metadata" playsinline poster="{{ '/assets/video/demo-poster.jpg' | relative_url }}">
+            <source src="{{ '/assets/video/heartbridge-demo.mp4' | relative_url }}" type="video/mp4">
+            Your browser can't play this video.
+          </video>
+          <figcaption>A HeartBridge prototype being set up on a training manikin.</figcaption>
         </figure>
       </div>
     </div>

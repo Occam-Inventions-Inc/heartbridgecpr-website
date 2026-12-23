@@ -59,7 +59,7 @@ redirect_from:
     <div class="advantage-grid">
     <div class="features">
       <div class="feature">
-        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27h28M6 27V11h20v16M16 11v8M12 19h8"/></svg>
+        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 27V11h20v16M16 11v8M12 19h8"/></svg>
         <div>
           <h3>Over-the-top design</h3>
           <p>HeartBridge aims to deploy over the top of the patient's chest, removing the need to slide a backboard underneath them first.</p>
