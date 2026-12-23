@@ -8,37 +8,25 @@ redirect_from:
 ---
 
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
+  {% assign hero_photo = site.static_files | where: "path", "/assets/images/hero.jpg" | first %}
+  {% if hero_photo %}<img class="hero-bg" src="{{ '/assets/images/hero.jpg' | relative_url }}" alt="">{% endif %}
+  <div class="wrap">
+    <div class="hero-card">
       <p class="eyebrow">Automated CPR for bystanders</p>
       <h1>Every second counts.</h1>
-      <p class="lead">HeartBridge is developing an automated CPR device for public places. It is designed so that rescuers with no medical training can start chest compressions on a patient while help is on the way.</p>
+      <p class="lead">HeartBridge is developing an automated CPR device for public places. It is being designed so that rescuers with no medical training can start chest compressions on a patient while help is on the way.</p>
       <div class="actions">
         <a class="button" href="#contact">Contact us</a>
         <a class="text-link" href="#advantage">How it's different</a>
       </div>
     </div>
-    <figure class="hero-media">
-      {% assign demo = site.static_files | where: "path", "/assets/video/heartbridge-demo.mp4" | first %}
-      {% if demo %}
-      <video controls preload="metadata" playsinline poster="{{ '/assets/video/demo-poster.jpg' | relative_url }}">
-        <source src="{{ '/assets/video/heartbridge-demo.mp4' | relative_url }}" type="video/mp4">
-        Your browser can't play this video.
-      </video>
-      {% else %}
-      <div class="photo photo-placeholder video-placeholder" role="img" aria-label="Demonstration video">
-        <span>Demo video<br><small>Upload to /assets/video/heartbridge-demo.mp4</small></span>
-      </div>
-      {% endif %}
-      <figcaption>A HeartBridge prototype being set up on a training manikin.</figcaption>
-    </figure>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
     <p class="eyebrow">Why it matters</p>
-    <h2>Cardiac arrest doesn't wait.</h2>
+    <h2>In cardiac arrest, early action makes the difference.</h2>
     <div class="stats">
       <div class="stat">
         <p class="stat-figure">350,000+</p>
@@ -74,21 +62,21 @@ redirect_from:
         <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27h28M6 27V11h20v16M16 11v8M12 19h8"/></svg>
         <div>
           <h3>Over-the-top design</h3>
-          <p>HeartBridge deploys over the top of the patient's chest, removing the need to slide a backboard underneath them first.</p>
+          <p>HeartBridge aims to deploy over the top of the patient's chest, removing the need to slide a backboard underneath them first.</p>
         </div>
       </div>
       <div class="feature">
         <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12h5l7-6v20l-7-6H4zM21 11a6 6 0 0 1 0 10M24 7a11 11 0 0 1 0 18"/></svg>
         <div>
           <h3>Guided setup</h3>
-          <p>Audio, visual and written prompts walk the rescuers through each step, from deploying the device to positioning it.</p>
+          <p>Audio, visual and written prompts are being built to walk the rescuers through each step, from deploying the device to positioning it.</p>
         </div>
       </div>
       <div class="feature">
         <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10l11-5 11 5v12l-11 5-11-5zM5 10l11 5 11-5M16 15v12"/></svg>
         <div>
           <h3>Compact storage</h3>
-          <p>The frame is folded in for storage, but is deployed quickly with the press of a button.</p>
+          <p>The frame will fold in for storage, and deploy quickly with the press of a button.</p>
         </div>
       </div>
     </div>
@@ -107,16 +95,26 @@ redirect_from:
     <div class="newsletter">
       <h3>Get updates</h3>
       <p>Occasional news on HeartBridge's progress. Not spam (we promise).</p>
-      {% if site.newsletter_action != "" %}
-      <form action="{{ site.newsletter_action }}" method="post">
-      {% else %}
-      <form action="mailto:{{ site.email }}?subject=Newsletter%20signup" method="post" enctype="text/plain">
-      {% endif %}
+      <form class="signup" action="{{ site.newsletter_action }}" method="post" target="_blank">
+        <input type="hidden" name="u" value="{{ site.newsletter_u }}">
+        <input type="hidden" name="id" value="{{ site.newsletter_id }}">
+        <div class="field-row">
+          <div>
+            <label for="fname">First name</label>
+            <input id="fname" name="MERGE1" type="text" autocomplete="given-name">
+          </div>
+          <div>
+            <label for="lname">Last name</label>
+            <input id="lname" name="MERGE2" type="text" autocomplete="family-name">
+          </div>
+        </div>
         <label for="email">Email address</label>
         <div class="field">
-          <input id="email" name="email" type="email" autocomplete="email" required>
+          <input id="email" name="MERGE0" type="email" autocomplete="email" required>
           <button class="button" type="submit">Sign up</button>
         </div>
+        <div class="hp" aria-hidden="true"><input type="text" name="b_{{ site.newsletter_u }}_{{ site.newsletter_id }}" tabindex="-1" value=""></div>
+        <p class="form-note">You'll get a confirmation email from Mailchimp. Unsubscribe anytime.</p>
       </form>
     </div>
   </div>

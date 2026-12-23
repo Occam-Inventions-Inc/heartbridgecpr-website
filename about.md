@@ -1,5 +1,6 @@
 ---
 layout: default
+carousel: true
 title: About
 permalink: /about
 redirect_from:
@@ -16,7 +17,25 @@ description: HeartBridge began as an MIT mechanical engineering team project and
 
 <section class="section">
   <div class="wrap journey">
-    {% include photo.html src="/assets/images/team.jpg" alt="The HeartBridge team waving on stage at MIT, with the prototype in front of them" label="Team photo" %}
+    <div class="carousel media-carousel" aria-label="HeartBridge video and photos" tabindex="0">
+      <div class="carousel-track">
+        <figure class="slide">
+          <video controls preload="metadata" playsinline poster="{{ '/assets/video/demo-poster.jpg' | relative_url }}">
+            <source src="{{ '/assets/video/heartbridge-demo.mp4' | relative_url }}" type="video/mp4">
+            Your browser can't play this video.
+          </video>
+          <figcaption>A HeartBridge prototype being set up on a training manikin.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="{{ '/assets/images/team.jpg' | relative_url }}" alt="The HeartBridge team waving on stage at MIT, with the prototype in front of them" loading="lazy">
+          <figcaption>2.009 final presentations, MIT, December 2025.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="{{ '/assets/images/team-lab.jpg' | relative_url }}" alt="The full 2.009 team gathered around the HeartBridge prototype in the lab" loading="lazy">
+          <figcaption>The 2.009 team in the lab.</figcaption>
+        </figure>
+      </div>
+    </div>
     <div class="journey-text" markdown="1">
 
 ## Our journey
@@ -33,7 +52,7 @@ Since then, we've kept building and testing the device, and sharing it with clin
 
 <section class="section timeline-section">
   <div class="wrap">
-    <h2>Milestones</h2>
+    <h2 class="center">Milestones</h2>
     <ol class="timeline">
       <li><span class="when">Fall 2025</span> Project begins in MIT's 2.009 mechanical engineering capstone (alpha prototype)</li>
       <li><span class="when">Feb 2026</span> Provisional patent filed</li>

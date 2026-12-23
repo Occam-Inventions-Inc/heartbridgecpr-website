@@ -12,9 +12,10 @@ location: Somerville, MA
 email: support@hbcpr.com
 linkedin: https://www.linkedin.com/company/heartbridgecpr/
 
-# Newsletter: paste the form URL from your email service (Mailchimp, Buttondown, Formspree...)
-# Until then, the signup form opens an email to the address above.
-newsletter_action: ""
+# Newsletter signup (Mailchimp audience). These come from the audience's signup form link.
+newsletter_action: "https://occaminvent.us8.list-manage.com/subscribe/post?u=f85cc0411dc9ca1ca36fdd55a&id=4854ff5be0"
+newsletter_u: f85cc0411dc9ca1ca36fdd55a
+newsletter_id: 4854ff5be0
 
 # Shown in the footer of every page
 disclaimer: >-
