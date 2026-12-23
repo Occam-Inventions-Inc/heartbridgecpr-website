@@ -54,12 +54,12 @@ Since then, we've kept building and testing the device, and sharing it with clin
   <div class="wrap">
     <h2 class="center">Milestones</h2>
     <ol class="timeline">
-      <li><span class="when">Fall 2025</span> Project begins in MIT's 2.009 mechanical engineering capstone (alpha prototype)</li>
-      <li><span class="when">Feb 2026</span> Provisional patent filed</li>
-      <li><span class="when">Mar 2026</span> Shown at REVIVE, Penn Medicine's resuscitation conference</li>
-      <li><span class="when">Aug 2026</span> Company incorporated</li>
-      <li><span class="when">Nov 2026</span> Device user testing</li>
-      <li><span class="when">Dec 2026</span> Beta prototype finished and first utility patent filed</li>
+      <li><div class="ms"><span class="when">Fall 2025</span>Project begins in MIT's 2.009 mechanical engineering capstone (alpha prototype)</div></li>
+      <li><div class="ms"><span class="when">Feb 2026</span>Provisional patent filed</div></li>
+      <li><div class="ms"><span class="when">Mar 2026</span>Shown at REVIVE, Penn Medicine's resuscitation conference</div></li>
+      <li><div class="ms"><span class="when">Aug 2026</span>Company incorporated</div></li>
+      <li><div class="ms"><span class="when">Nov 2026</span>Device user testing</div></li>
+      <li><div class="ms"><span class="when">Dec 2026</span>Beta prototype finished and first utility patent filed</div></li>
     </ol>
   </div>
 </section>
