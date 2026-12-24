@@ -13,9 +13,9 @@ email: support@hbcpr.com
 linkedin: https://www.linkedin.com/company/heartbridgecpr/
 
 # Newsletter signup (Mailchimp audience). These come from the audience's signup form link.
-newsletter_action: "https://occaminvent.us8.list-manage.com/subscribe/post?u=f85cc0411dc9ca1ca36fdd55a&id=4854ff5be0"
-newsletter_u: f85cc0411dc9ca1ca36fdd55a
-newsletter_id: 4854ff5be0
+newsletter_action: "https://heartbridgecpr.us11.list-manage.com/subscribe/post?u=79f3efe74380480a991f91bad&id=2d7435f0f4"
+newsletter_u: 79f3efe74380480a991f91bad
+newsletter_id: 2d7435f0f4
 
 # Shown in the footer of every page
 disclaimer: >-
