@@ -1,10 +1,9 @@
 title: HeartBridge
 description: HeartBridge is developing an automated CPR device designed for bystanders.
-# While the site lives at trentoi.github.io/heartbridgecpr-website, baseurl must match the repo name.
-# When heartbridgecpr.com is connected, change baseurl to "" and url to "https://heartbridgecpr.com".
-url: "https://trentoi.github.io"
-baseurl: "/heartbridgecpr-website"
-# true = search engines are told not to index this copy. Set to false at launch.
+# The site is served at heartbridgecpr.com (see the CNAME file), so baseurl is empty.
+url: "https://heartbridgecpr.com"
+baseurl: ""
+# true = search engines are told not to index the site. Set to false once the content is signed off.
 staging: true
 
 # Contact details used across the site
