@@ -9,7 +9,7 @@ Source for the HeartBridge website, published with GitHub Pages.
 | Home page | `index.md` |
 | About page | `about.md` |
 | News items | `_data/news.yml` |
-| Email, LinkedIn, newsletter, disclaimer | `_config.yml` |
+| Email, LinkedIn, Mailchimp signup, disclaimer | `_config.yml` |
 | Photos | `assets/images/` |
 | Demo video | `assets/video/` |
 | Styling | `assets/css/site.css` |
@@ -30,8 +30,14 @@ Open `_data/news.yml`, copy one block (from `- date:` down to its last link), pa
 
 Upload with **Add file → Upload files** into `assets/images/`, using the exact file name the page expects. Until a photo is uploaded, the page shows a dashed placeholder telling you the file name.
 
-- `assets/images/team.jpg`: About page team photo
+- `assets/images/hero.jpg`: Home page background (shown in grayscale automatically). Replace it with any photo you have the rights to use.
+- `assets/images/device-closeup.jpg`: Home page, next to "The HeartBridge advantage"
+- `assets/images/team.jpg` and `assets/images/team-lab.jpg`: About page slideshow, with the demo video
+- `assets/images/news-gallery/`: News page slideshow. The list, order and captions are in `_data/news_gallery.yml`
+- `assets/images/library/`: photos kept for later, not shown on any page yet
+
+To give a news item a preview photo, upload it to `assets/images/news/` and add a line like `image: /assets/images/news/revive-2026.jpg` to that item in `_data/news.yml`.
 
 ## Demo video
 
-The home page plays `assets/video/heartbridge-demo.mp4` with `assets/video/demo-poster.jpg` as its still image. Keep the video under about 25 MB so it loads quickly.
+The About page slideshow plays `assets/video/heartbridge-demo.mp4` with `assets/video/demo-poster.jpg` as its still image. Keep the video under about 25 MB so it loads quickly.

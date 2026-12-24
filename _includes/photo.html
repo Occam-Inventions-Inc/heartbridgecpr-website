@@ -4,9 +4,9 @@
 {% endcomment %}
 {% assign found = site.static_files | where: "path", include.src | first %}
 {% if found %}
-  <img class="photo" src="{{ include.src | relative_url }}" alt="{{ include.alt }}" loading="lazy">
+  <img class="photo {{ include.class }}" src="{{ include.src | relative_url }}" alt="{{ include.alt }}" loading="lazy">
 {% else %}
-  <div class="photo photo-placeholder" role="img" aria-label="{{ include.alt }}">
+  <div class="photo photo-placeholder {{ include.class }}" role="img" aria-label="{{ include.alt }}">
     <span>{{ include.label }}<br><small>Upload to {{ include.src }}</small></span>
   </div>
 {% endif %}

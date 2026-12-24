@@ -8,12 +8,14 @@ baseurl: "/heartbridgecpr-website"
 staging: true
 
 # Contact details used across the site
+location: Somerville, MA
 email: support@hbcpr.com
 linkedin: https://www.linkedin.com/company/heartbridgecpr/
 
-# Newsletter: paste the form URL from your email service (Mailchimp, Buttondown, Formspree...)
-# Until then, the signup form opens an email to the address above.
-newsletter_action: ""
+# Newsletter signup (Mailchimp audience). These come from the audience's signup form link.
+newsletter_action: "https://heartbridgecpr.us11.list-manage.com/subscribe/post?u=79f3efe74380480a991f91bad&id=2d7435f0f4"
+newsletter_u: 79f3efe74380480a991f91bad
+newsletter_id: 2d7435f0f4
 
 # Shown in the footer of every page
 disclaimer: >-
