@@ -1,28 +1,30 @@
-# Photos that rotate at the top of the News page, in order.
+# Photos that rotate at the top of the News page, newest first.
 # src: the file in assets/images/news-gallery/
-# alt: a short description for screen readers
+# alt: a short description for screen readers (avoid double quotes)
 # caption (optional): shown on the photo
 # focus (optional): which part of the photo to keep when it's cropped, as "left% top%"
 
+- src: /assets/images/news-gallery/mobilising-the-power-of-people.jpg
+  alt: A HeartBridge team member at the Red Social Innovation Summit in London
+  caption: Red Social Innovation Summit (London, UK)
+  focus: 50% 50%
+
 - src: /assets/images/news-gallery/devicetalks-boston-2026.jpg
   alt: Two HeartBridge team members and their MIT lecturer at DeviceTalks Boston
-  caption: DeviceTalks Boston, May 2026
+  caption: DeviceTalks Boston 2026
   focus: 50% 30%
 
 - src: /assets/images/news-gallery/mexpo-2026.jpg
-  alt: Three team members at the HeartBridge table at MIT's MEXpo
-  caption: MIT MechE MEXpo 2026
+  alt: Three team members at the HeartBridge table at MIT MExpo
+  caption: MIT MExpo 2026
+  focus: 50% 55%
+
+- src: /assets/images/news-gallery/conference-booth.jpg
+  alt: Team members talking with visitors at the HeartBridge booth at REVIVE
+  caption: REVIVE 2026 (Penn Medicine)
   focus: 50% 55%
 
 - src: /assets/images/news-gallery/philadelphia.jpg
   alt: The HeartBridge prototype in front of the LOVE sculpture in Philadelphia
-  caption: Philadelphia
-  focus: 50% 62%
-
-- src: /assets/images/news-gallery/mobilising-the-power-of-people.jpg
-  alt: A HeartBridge team member at a "Mobilising the power of people" event
-  focus: 50% 50%
-
-- src: /assets/images/news-gallery/conference-booth.jpg
-  alt: Team members talking with visitors at the HeartBridge booth
-  focus: 50% 55%
+  caption: Brotherly Love
+  focus: 50% 73%

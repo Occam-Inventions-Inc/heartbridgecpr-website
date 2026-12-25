@@ -21,11 +21,11 @@ description: HeartBridge began as an MIT mechanical engineering team project and
       <div class="carousel-track">
         <figure class="slide">
           <img src="{{ '/assets/images/team.jpg' | relative_url }}" alt="The HeartBridge team waving on stage at MIT, with the prototype in front of them" loading="lazy">
-          <figcaption>2.009 final presentations, MIT, December 2025.</figcaption>
+          <figcaption>MIT 2.009 final presentation, December 2025. Photo by 2025 2.009 Students, Staff, and Friends.</figcaption>
         </figure>
         <figure class="slide">
           <img src="{{ '/assets/images/team-lab.jpg' | relative_url }}" alt="The full 2.009 team gathered around the HeartBridge prototype in the lab" loading="lazy">
-          <figcaption>The 2.009 team in the lab.</figcaption>
+          <figcaption>The 2.009 Green Team in the lab.</figcaption>
         </figure>
         <figure class="slide">
           <video controls preload="metadata" playsinline poster="{{ '/assets/video/demo-poster.jpg' | relative_url }}">
@@ -70,11 +70,11 @@ Since then, we've kept building and testing the device, and sharing it with clin
     <div class="mission-points">
       <div>
         <h3>Empower bystanders</h3>
-        <p>Many people who witness a cardiac arrest have no medical training. We want to enable them to start effective chest compressions on the patient anyway, without needing the strength to keep them going.</p>
+        <p>Many people who witness a cardiac arrest have outdated or no medical training. We want to enable them to start effective chest compressions on the patient anyway, without needing the strength to keep them going.</p>
       </div>
       <div>
         <h3>Work alongside existing systems</h3>
-        <p>HeartBridge is meant to support the chain of survival, not replace it. Calling 911, using an AED and handing the patient over to emergency responders all still come first. We also want to see more people trained in CPR and basic life support (BLS), so that more rescuers are ready to act.</p>
+        <p>HeartBridge is meant to support the chain of survival, not replace it. Calling 911, using an AED, and handing the patient over to emergency responders still come first. We also want to see more people trained in CPR and basic life support (BLS), so more rescuers are ready to act.</p>
       </div>
     </div>
   </div>

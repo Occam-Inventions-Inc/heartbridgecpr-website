@@ -48,7 +48,7 @@ redirect_from:
   <div class="wrap"><div class="mission-inner">
     <p class="eyebrow">Our mission</p>
     <p class="mission-statement">Help bystanders give high-quality CPR, without professional training or physical strength.</p>
-    <p>Decades ago, AEDs moved out of ambulances and into airports, gyms and schools. Mechanical CPR hasn't made that move yet. Our goal is to build a device simple enough to sit in the same public places.</p>
+    <p>Decades ago, AEDs moved out of ambulances and into airports, gyms, and schools. Mechanical CPR hasn't made that move yet. Our goal is to build a device simple enough to sit in the same public places.</p>
   </div></div>
 </section>
 
@@ -69,7 +69,7 @@ redirect_from:
         <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12h5l7-6v20l-7-6H4zM21 11a6 6 0 0 1 0 10M24 7a11 11 0 0 1 0 18"/></svg>
         <div>
           <h3>Guided setup</h3>
-          <p>Audio, visual and written prompts are being built to walk the rescuers through each step, from deploying the device to positioning it.</p>
+          <p>Audio, visual, and written prompts are being built to walk the rescuers through each step, from deploying the device to positioning it.</p>
         </div>
       </div>
       <div class="feature">
@@ -89,7 +89,7 @@ redirect_from:
   <div class="wrap contact-grid">
     <div>
       <h2>Get in touch.</h2>
-      <p>Questions, partnerships or press: we'd like to hear from you.</p>
+      <p>Questions, partnerships, or press: we'd like to hear from you.</p>
       <a class="button" href="mailto:{{ site.email }}">Contact us</a>
     </div>
     <div class="newsletter">
