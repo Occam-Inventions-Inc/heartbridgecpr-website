@@ -3,8 +3,8 @@ description: HeartBridge is developing an automated CPR device designed for byst
 # The site is served at heartbridgecpr.com (see the CNAME file), so baseurl is empty.
 url: "https://heartbridgecpr.com"
 baseurl: ""
-# true = search engines are told not to index the site. Set to false once the content is signed off.
-staging: true
+# true = search engines are told not to index the site.
+staging: false
 
 # Contact details used across the site
 location: Somerville, MA
@@ -31,6 +31,7 @@ nav:
 
 plugins:
   - jekyll-redirect-from
+  - jekyll-sitemap
 
 exclude:
   - README.md
